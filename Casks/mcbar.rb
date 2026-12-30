@@ -1,6 +1,6 @@
 cask "mcbar" do
-  version "1.0.1"
-  sha256 "d335b7b4678a383d18efa129a68a0254e33b26b5878988b96affad7a7580cca0"
+  version "1.0.2"
+  sha256 "7ed41fc7df9d88a9012e025e65ddfacea0dee14f3e49d79e4a0a946c0b3f7957"
 
   url "https://github.com/hagema-tech/McBar/releases/download/v#{version}/McBar-#{version}.zip"
   name "McBar"
